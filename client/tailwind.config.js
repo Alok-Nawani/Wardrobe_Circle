@@ -11,6 +11,7 @@ export default {
       },
       colors: {
         brand: {
+          300: '#E8D5B0', // light gold
           400: '#D4B886', // gold accent
           500: '#C2A578',
           600: '#A88D60',
