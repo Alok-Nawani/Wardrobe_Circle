@@ -8,7 +8,7 @@ import { sendEmail, emailVerifyTemplate, passwordResetTemplate } from '../utils/
 
 // ── Token Helpers ──────────────────────────────────────────
 const signAccessToken = (id, role) =>
-  jwt.sign({ _id: id, role }, process.env.JWT_SECRET, {
+  jwt.sign({ _id: id, role }, process.env.JWT_ACCESS_SECRET, {
     expiresIn: process.env.JWT_ACCESS_EXPIRY || '15m',
   });
 
