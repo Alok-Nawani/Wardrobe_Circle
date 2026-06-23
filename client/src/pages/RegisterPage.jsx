@@ -43,11 +43,18 @@ export default function RegisterPage() {
         </div>
 
         <div className="glass-card p-8">
-          <a href={`${import.meta.env.VITE_API_URL}/auth/google`}
-             className="btn-secondary w-full mb-6 gap-3">
-            <GoogleIcon />
-            Continue with Google
-          </a>
+          {import.meta.env.VITE_API_URL ? (
+            <a href={`${import.meta.env.VITE_API_URL}/auth/google`}
+               className="btn-secondary w-full mb-6 gap-3">
+              <GoogleIcon />
+              Continue with Google
+            </a>
+          ) : (
+            <button disabled className="btn-secondary w-full mb-6 gap-3 opacity-40 cursor-not-allowed">
+              <GoogleIcon />
+              Continue with Google
+            </button>
+          )}
 
           <div className="flex items-center gap-4 mb-6">
             <div className="divider" />

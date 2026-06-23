@@ -3412,3 +3412,5 @@
 2026-06-23 16:30:29 [info]: ✅ MongoDB connected: 127.0.0.1
 2026-06-23 16:30:29 [info]: 🔌 Socket.io initialized
 2026-06-23 16:30:29 [info]: 🚀 Wardrobe Circle server running on port 5001 [development]
+2026-06-23 16:49:18 [info]: ☁️  Cloudinary configured
+2026-06-23 16:49:18 [info]: ✅ MongoDB connected: 127.0.0.1
